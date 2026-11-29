@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black_background"
+    tools:context=".FormFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Кнопка Назад -->
+            <Button
+                android:id="@+id/btnBackForm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="24dp"
+                android:text="Назад"
+                android:textColor="@color/accent_purple"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                 />
+
+            <!-- Заголовок -->
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Музыка"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:paddingBottom="16dp" />
+
+            <!-- Поля ввода -->
+            <EditText
+                android:id="@+id/number_music"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Номер композиции"
+                android:inputType="number"
+                style="@style/CustomEditText" />
+
+            <EditText
+                android:id="@+id/music"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Название музыки"
+                android:inputType="text"
+                style="@style/CustomEditText" />
+
+            <EditText
+                android:id="@+id/author"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Автор"
+                android:inputType="text"
+                style="@style/CustomEditText" />
+
+            <Spinner
+                android:id="@+id/spinnerPlaylist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/accent_purple" />
+
+            <!-- Кнопка выбора аудио -->
+            <Button
+                android:id="@+id/btnSelectAudio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Выбрать аудиофайл"
+                android:textColor="#000000"
+                android:backgroundTint="#BB86FC"
+                app:cornerRadius="24dp" />
+
+            <!-- Текст выбранного файла -->
+            <TextView
+                android:id="@+id/tvSelectedAudio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="8dp"
+                android:text="Файл не выбран"
+                android:textColor="@color/text_secondary" />
+
+            <!-- Кнопка Добавить -->
+            <Button
+                android:id="@+id/showButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Добавить"
+                android:textColor="#000000"
+                android:backgroundTint="#BB86FC"
+                app:cornerRadius="24dp" />
+
+            <!-- Кнопка Создать плейлист с песней -->
+            <Button
+                android:id="@+id/btnCreatePlaylistWithSong"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Создать плейлист вместе с этой песней"
+                android:textColor="#000000"
+                android:backgroundTint="#BB86FC"
+                app:cornerRadius="24dp" />
+
+            <!-- Кнопка Очистить -->
+            <Button
+                android:id="@+id/Clean"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Очистить"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#CF6679"
+                app:cornerRadius="24dp" />
+
+            <!-- Результат -->
+            <TextView
+                android:id="@+id/resultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="16dp"
+                android:textColor="@color/text_secondary" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

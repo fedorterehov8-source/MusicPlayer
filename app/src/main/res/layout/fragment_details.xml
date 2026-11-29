@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/black_background">
+
+    <Button
+        android:id="@+id/btnBackDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Назад"
+        android:layout_marginTop="24dp"
+        android:textColor="@color/accent_purple"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_marginBottom="8dp" />
+
+
+    <ImageView
+        android:id="@+id/ivCover"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/images" />
+
+
+    <EditText
+        android:id="@+id/etTitle"
+        style="@style/CustomEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Название"
+        android:outlineProvider="paddedBounds" />
+
+    <EditText
+        android:id="@+id/etAuthor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Автор"
+        style="@style/CustomEditText" />
+
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:progressTint="@color/accent_purple" />
+
+
+    <TextView
+        android:id="@+id/tvTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:textColor="@color/text_secondary"
+        android:text="0:00 / 0:00" />
+
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Сохранить изменения"
+        android:textColor="#000000"
+        android:backgroundTint="#BB86FC"
+        app:cornerRadius="24dp" />
+
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Удалить"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#CF6679"
+        app:cornerRadius="24dp" />
+
+    <!-- Блок управления (Prev, Play, Next) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btnPrev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏮"
+            android:textColor="#000000"
+            android:backgroundTint="#BB86FC"
+            app:cornerRadius="24dp" />
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:text=""
+            android:textColor="#000000"
+            android:backgroundTint="#BB86FC"
+            app:cornerRadius="24dp" />
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏭"
+            android:textColor="#000000"
+            android:backgroundTint="#BB86FC"
+            app:cornerRadius="24dp" />
+    </LinearLayout>
+
+    <!-- Пластинка -->
+    <ImageView
+        android:id="@+id/ivVinyl"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="40dp"
+        android:src="@drawable/capy"
+        android:scaleType="fitCenter" />
+
+</LinearLayout>

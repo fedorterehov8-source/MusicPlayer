@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Music_libraly</string>
+    <string name="music">Музыка</string>
+    <string name="number_mus">Номер композиции</string>
+    <string name="dur">Длительность</string>
+    <string name="decs">Описание</string>
+    <string name="author">Автор</string>
+    <string name="nameMusic">Название музыки</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="Add">Добавить</string>
+    <string name="ViewFirst">Показать первую запись</string>
+    <string name="ViewSecond">Показать вторую запись</string>
+    <string name="NameProj">Название проекта: Music library</string>
+    <string name="Topic">Тема: Музыкальная библиотека</string>
+    <string name="no_records">Записей пока нет</string>
+</resources>
